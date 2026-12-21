@@ -727,7 +727,7 @@ detection:
 ## History
 
 - 2025-08-02 Specification v2.1.0
-  - add metric corelation with:
+  - add metric correlation with:
     - value_sum
     - value_avg
     - value_percentile

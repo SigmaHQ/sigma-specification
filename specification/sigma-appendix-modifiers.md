@@ -119,7 +119,7 @@ The modifiers listed in this section can only be applied to IP values.
   - Replace placeholder with wildcard `*`, which should only be used as last resort. (`WildcardPlaceholderTransformation`/`wildcard_placeholders`)
 
 - `fieldref`: Modifies a plain string into a field reference. A field reference can be used to compare fields of matched
-  events directly at query/matching time. Can be conbine with the `neq` modifier.
+  events directly at query/matching time. Can be combined with the `neq` modifier.
 
 ## History
 

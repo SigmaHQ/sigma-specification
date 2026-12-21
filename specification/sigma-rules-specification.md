@@ -748,7 +748,7 @@ A scope with the value `server` can be added to limit this rule only to Windows 
 
 ## Rule Correlation
 
-Correlation allows several events to be linked together. To make it easier to read these corelation rules, they are written in meta-rules.
+Correlation allows several events to be linked together. To make it easier to read these correlation rules, they are written in meta-rules.
 
 Check out the [Sigma Correlation Rules Specification](sigma-correlation-rules-specification.md) for more details.
 
