@@ -114,7 +114,8 @@ To keep the file names interoperable use the following:
 - Use `_` instead of a space
 - Use `.yml` as a file extension
 
-As a best practice use the prefix `mr_`.
+As a best practice, prefix correlation rule filenames with `mr_`, short for meta-rule. This is a
+naming convention only and is not required for a rule to be parsed or converted.
 
 #### Schema
 
