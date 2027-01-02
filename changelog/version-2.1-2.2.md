@@ -26,6 +26,8 @@ The following is a non-exhaustive list of changes between the v2.1.0 and v2.2.0 
 
 ## Taxonomy
 
+- Windows services: Use the real channel names instead of Event Viewer display names or provider names for `dns-client`, `dns-server-analytic`, `dns-server-audit`, `hyper-v-worker`, `kernel-event-tracing`, `security-mitigations` and `vhdmp` [PR #750](https://github.com/SigmaHQ/pySigma/pull/750)
+
 ## Correlation
 
 - Add `tags` field
